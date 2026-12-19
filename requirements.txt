@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu; sys_platform != 'darwin'
+torch==2.5.1; sys_platform == 'darwin'
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+scikit-learn==1.8.0
+matplotlib==3.10.8
+scipy==1.17.0
+jax==0.7.1
+jaxlib==0.7.1
+Pillow>=10
+imageio-ffmpeg==0.6.0
